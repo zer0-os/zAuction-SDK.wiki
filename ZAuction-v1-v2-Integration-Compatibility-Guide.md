@@ -6,7 +6,7 @@
  * `getZAuctionSpendAllowance` -> `getZAuctionSpendAllowanceByBid`
  * `approveZAuctionSpendTradeTokens` -> `approveZAuctionSpendTradeTokensByBid`
 
-The main difference here being that the bid will be needed to be included in the method context
+The main difference here being that the bid will be needed to be included when you call these methods
 
 Including below are the places where these changes need to be made
 
