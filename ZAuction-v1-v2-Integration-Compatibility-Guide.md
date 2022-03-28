@@ -3,10 +3,10 @@
 2. Replace the following calls with their new equivalents
  * `isZAuctionApprovedToTransferNft`-> `isZAuctionApprovedToTransferNftByBid`
  * `approveZAuctionTransferNft` -> `approveZAuctionTransferNftByBid`
- * `getZAuctionSpendAllowance` -> `getZAuctionSpendAllowanceByVid`
+ * `getZAuctionSpendAllowance` -> `getZAuctionSpendAllowanceByBid`
  * `approveZAuctionSpendTradeTokens` -> `approveZAuctionSpendTradeTokensByBid`
 
-You will need to pass the bid as a parameter
+The main difference here being that the bid will be needed to be included in the method context
 
 ```ts
 isZAuctionApprovedToTransferNftByBid: async (
