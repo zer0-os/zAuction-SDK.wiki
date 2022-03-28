@@ -1,10 +1,11 @@
 ## dapp ZAuctionV1/V2Backwards Compatibility Changes Guide:
 1. Upgrade to zAuction-sdk version  `0.0.45`
 2. Replace the following calls with their new equivalents
- * `isZAuctionApprovedToTransferNft`
- * `approveZAuctionTransferNftBy`
- * `getZAuctionSpendAllowanceBy`
- * `approveZAuctionSpendTradeTokensBy`
+ * `isZAuctionApprovedToTransferNft`-> `isZAuctionApprovedToTransferNftByBid`
+ * `approveZAuctionTransferNft` -> `approveZAuctionTransferNftByBid`
+ * `getZAuctionSpendAllowance` -> `getZAuctionSpendAllowanceByVid`
+ * `approveZAuctionSpendTradeTokens` -> `approveZAuctionSpendTradeTokensByBid`
+
 You will need to pass the bid as a parameter
 
 ```ts
