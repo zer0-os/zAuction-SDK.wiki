@@ -8,6 +8,8 @@
 
 The main difference here being that the bid will be needed to be included in the method context
 
+Including below are the places where these changes need to be made
+
 ```ts
 isZAuctionApprovedToTransferNftByBid: async (
 account: string,
